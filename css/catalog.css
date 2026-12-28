@@ -131,3 +131,22 @@ footer {
   .page-nav { padding: 0 8px; }
   .page-nums button { min-width: 32px; padding: 0 6px; }
 }
+
+/* Title + search */
+.title {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  font-size: 2rem; font-weight: 800; letter-spacing: -0.02em;
+  padding: 36px 0 22px;
+}
+.search-wrap { position: relative; margin-bottom: 18px; }
+.search-icon {
+  position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+  color: #77778c; pointer-events: none;
+}
+.search-wrap input {
+  width: 100%; background: #16161f; border: 1px solid #262633; border-radius: 14px;
+  color: #eceaf4; padding: 15px 18px 15px 46px; font-size: 1rem; outline: none;
+  transition: border-color .15s;
+}
+.search-wrap input::placeholder { color: #77778c; }
+.search-wrap input:focus { border-color: #A072EE; }
