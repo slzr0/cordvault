@@ -1,0 +1,15 @@
+{
+  "name": "Roboto",
+  "main": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-700-normal.woff2"
+  },
+  "display": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/files/roboto-latin-700-normal.woff2"
+  }
+}

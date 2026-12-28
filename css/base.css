@@ -1,0 +1,81 @@
+:root {
+  --bg: #0e0e13;
+  --surface: #16161f;
+  --border: #23232f;
+  --text: #eceaf4;
+  --muted: #9b97ad;
+  --accent: #A072EE;
+  --accent-dark: #7c4dff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+}
+nav { display: flex; gap: 26px; }
+nav a { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+nav a:hover { color: var(--text); }
+
+/* Layout */
+main { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+section { padding: 56px 0 8px; }
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Hero */
+.hero { text-align: center; padding: 72px 0 40px; }
+.hero-mark { margin-bottom: 26px; }
+.hero h1 {
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+.hero p { color: var(--muted); font-size: 1.08rem; margin: 18px auto 30px; max-width: 480px; }
+.hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 26px;
+  border-radius: 10px;
+  font-size: 0.98rem;
+  transition: background 0.15s;
+}
+.btn:hover { background: var(--accent-dark); }
+.btn-quiet { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+.btn-quiet:hover { background: var(--surface); border-color: var(--accent); }
+.clients { font-size: 0.9rem !important; margin-top: 34px !important; letter-spacing: 0.02em; }
+
