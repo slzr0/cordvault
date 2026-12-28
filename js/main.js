@@ -2,7 +2,7 @@ import { FONTS } from "./data/fonts.js";
 import { copyIcon } from "./icons.js";
 import { bindCopyButtons } from "./copy.js";
 
-const PER_PAGE = 12;
+const PER_PAGE = 15;
 const BASE = "https://cordvault-six.vercel.app";
 let page = 1;
 let category = "All";
