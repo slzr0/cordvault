@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Bebas Neue",
+  "description": "Tall condensed display, poster style.",
+  "previewText": "Bebas Neue",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/bebas-neue.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/bebas-neue.json"
+}

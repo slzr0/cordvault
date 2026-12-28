@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Raleway",
+  "description": "Elegant thin-to-bold display sans.",
+  "previewText": "Raleway",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/raleway.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/raleway.json"
 }

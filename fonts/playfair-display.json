@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Playfair Display",
+  "description": "Elegant high-contrast serif.",
+  "previewText": "Playfair Display",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/playfair-display.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/playfair-display.json"
+}

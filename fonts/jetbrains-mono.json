@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "JetBrains Mono",
+  "description": "Monospace hacker vibe for code lovers.",
+  "previewText": "JetBrains Mono",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/jetbrains-mono.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/files/jetbrains-mono-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/jetbrains-mono.json"
 }

@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Lobster",
+  "description": "Bold retro script.",
+  "previewText": "Lobster",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/lobster.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/lobster.json"
+}

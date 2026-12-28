@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Barlow",
+  "description": "Slightly condensed grotesque, sporty.",
+  "previewText": "Barlow",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/barlow.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/barlow.json"
 }

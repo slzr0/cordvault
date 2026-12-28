@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Poppins",
+  "description": "Geometric and friendly, rounded letterforms.",
+  "previewText": "Poppins",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/poppins.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/files/poppins-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/poppins.json"
 }

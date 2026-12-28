@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "VT323",
+  "description": "Retro terminal pixel font.",
+  "previewText": "VT323",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/vt323.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/vt323.json"
+}

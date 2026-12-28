@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Caveat",
+  "description": "Natural handwriting.",
+  "previewText": "Caveat",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/caveat.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/caveat.json"
+}

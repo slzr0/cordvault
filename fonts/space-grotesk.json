@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Space Grotesk",
+  "description": "Futuristic grotesque with character.",
+  "previewText": "Space Grotesk",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/space-grotesk.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/space-grotesk.json"
 }

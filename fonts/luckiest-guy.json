@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Luckiest Guy",
+  "description": "Bold cartoon poster letters.",
+  "previewText": "Luckiest Guy",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/luckiest-guy.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/luckiest-guy.json"
+}

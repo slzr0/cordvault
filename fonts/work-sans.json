@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Work Sans",
+  "description": "Optimized for screens, clean and simple.",
+  "previewText": "Work Sans",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/work-sans.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/files/work-sans-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/work-sans.json"
 }

@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Silkscreen",
+  "description": "Tiny pixel screen font.",
+  "previewText": "Silkscreen",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/silkscreen.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/silkscreen.json"
+}

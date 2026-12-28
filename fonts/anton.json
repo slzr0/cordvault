@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Anton",
+  "description": "Heavy condensed headline font.",
+  "previewText": "Anton",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/anton.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/anton.json"
+}

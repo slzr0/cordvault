@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Quicksand",
+  "description": "Rounded geometric, cute and clean.",
+  "previewText": "Quicksand",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/quicksand.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/quicksand@5/files/quicksand-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/quicksand.json"
 }

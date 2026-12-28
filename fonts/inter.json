@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Inter",
+  "description": "Clean and modern. The safe default.",
+  "previewText": "Inter",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/inter.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/inter.json"
 }

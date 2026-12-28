@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Outfit",
+  "description": "Geometric with a techy, modern feel.",
+  "previewText": "Outfit",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/outfit.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/files/outfit-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/outfit.json"
 }

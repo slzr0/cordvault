@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Dancing Script",
+  "description": "Casual handwritten script.",
+  "previewText": "Dancing Script",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/dancing-script.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/dancing-script.json"
+}

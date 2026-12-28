@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Righteous",
+  "description": "Geometric display with retro curves.",
+  "previewText": "Righteous",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/righteous.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/righteous.json"
+}

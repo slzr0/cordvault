@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Oswald",
+  "description": "Condensed gothic, strong and narrow.",
+  "previewText": "Oswald",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/oswald.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/oswald.json"
+}

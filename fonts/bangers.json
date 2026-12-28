@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Bangers",
+  "description": "Comic book display letters.",
+  "previewText": "Bangers",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/bangers.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/bangers.json"
+}

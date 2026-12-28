@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Audiowide",
+  "description": "Techno display, racing vibe.",
+  "previewText": "Audiowide",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/audiowide.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/audiowide.json"
+}

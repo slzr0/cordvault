@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Montserrat",
+  "description": "Bold geometric headings energy.",
+  "previewText": "Montserrat",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/montserrat.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/files/montserrat-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/montserrat.json"
 }

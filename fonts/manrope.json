@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Manrope",
+  "description": "Modern geometric, very popular right now.",
+  "previewText": "Manrope",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/manrope.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/files/manrope-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/manrope.json"
 }

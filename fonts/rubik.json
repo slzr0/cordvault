@@ -1,15 +1,27 @@
 {
+  "spec": 1,
   "name": "Rubik",
+  "description": "Slightly rounded corners, friendly UI font.",
+  "previewText": "Rubik",
   "main": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-700-normal.woff2"
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/rubik.ttf"
   },
-  "display": {
-    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-400-normal.woff2",
-    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-500-normal.woff2",
-    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-600-normal.woff2",
-    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-700-normal.woff2"
-  }
+  "source": "https://cordvault-six.vercel.app/fonts/rubik.json"
 }

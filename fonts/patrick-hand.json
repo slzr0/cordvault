@@ -1,0 +1,27 @@
+{
+  "spec": 1,
+  "name": "Patrick Hand",
+  "description": "Neat comic handwriting.",
+  "previewText": "Patrick Hand",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-Normal": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-Medium": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-Bold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-MediumItalic": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-SemiboldItalic": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-BoldItalic": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "ggsans-ExtraBoldItalic": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "NotoSans-Normal": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "NotoSans-Medium": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "NotoSans-Semibold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "NotoSans-Bold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "NotoSans-ExtraBold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "NotoSans-NormalItalic": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf",
+    "SourceCodePro-Semibold": "https://cordvault-six.vercel.app/assets/fonts/patrick-hand.ttf"
+  },
+  "source": "https://cordvault-six.vercel.app/fonts/patrick-hand.json"
+}
