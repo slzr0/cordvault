@@ -79,3 +79,5 @@ h2 {
 .btn-quiet:hover { background: var(--surface); border-color: var(--accent); }
 .clients { font-size: 0.9rem !important; margin-top: 34px !important; letter-spacing: 0.02em; }
 
+
+.hero-line { color: #b8b8c7; margin: 28px 0 20px; font-size: 16px; }
