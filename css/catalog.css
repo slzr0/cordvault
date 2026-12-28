@@ -15,7 +15,7 @@
   padding: 9px 14px;
   font-size: 0.92rem;
   outline: none;
-  width: 200px;
+  width: 100%; padding: 13px 16px; font-size: 1rem;
 }
 .section-head input:focus { border-color: var(--accent); }
 
