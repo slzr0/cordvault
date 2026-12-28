@@ -3,73 +3,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CordVault — Themes & Fonts</title>
-<meta name="description" content="Simple catalog of themes and fonts for Discord client mods.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23A072EE'/%3E%3Cpath d='M26 24 L50 76 L74 24 L61 24 L50 50 L39 24 Z' fill='white'/%3E%3C/svg%3E">
+<title>CordVault — Fonts</title>
+<meta name="description" content="Simple font catalog for Discord client mods. Copy a URL, paste it in your client, done.">
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/catalog.css">
 </head>
 <body>
-
-<header>
-  <a class="logo" href="#">
-    <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#A072EE"/><path d="M26 24 L50 76 L74 24 L61 24 L50 50 L39 24 Z" fill="#fff"/></svg>
+<header class="site-header">
+  <a class="brand" href="/">
+    <svg width="28" height="28" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#A072EE"/><path d="M26 24 L50 76 L74 24 L61 24 L50 50 L39 24 Z" fill="#fff"/></svg>
     CordVault
   </a>
   <nav>
-    <a href="#themes">Themes</a>
     <a href="#fonts">Fonts</a>
     <a href="#install">Install</a>
+    <a href="https://github.com/slzr0/cordvault">GitHub</a>
   </nav>
 </header>
 
 <main>
   <section class="hero">
-    <svg class="hero-mark" width="72" height="72" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#A072EE"/><path d="M26 24 L50 76 L74 24 L61 24 L50 50 L39 24 Z" fill="#fff"/></svg>
-    <h1>Themes &amp; fonts<br>for your client.</h1>
-    <p>Copy a URL, paste it in your client, done.</p>
-    <div class="hero-actions">
-      <a class="btn" href="#themes">Browse Themes</a>
-      <a class="btn btn-quiet" href="#fonts">Browse Fonts</a>
-    </div>
+    <h1>Fonts for your client.</h1>
+    <p><span id="font-count"></span> fonts. Copy a URL, paste it in your client, done.</p>
   </section>
 
-  <section id="themes">
-    <div class="section-head">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A072EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
-        Themes
-      </h2>
-      <input id="theme-search" type="search" placeholder="Search themes" aria-label="Search themes">
-    </div>
-    <ul class="list" id="theme-list"></ul>
-  </section>
-
-  <section id="fonts">
-    <div class="section-head">
+  <section id="fonts" class="catalog">
+    <div class="catalog-head">
       <h2>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A072EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" x2="15" y1="20" y2="20"/><line x1="12" x2="12" y1="4" y2="20"/></svg>
         Fonts
       </h2>
-      <input id="font-search" type="search" placeholder="Search fonts" aria-label="Search fonts">
+      <input type="search" id="font-search" placeholder="Search fonts...">
     </div>
-    <ul class="list" id="font-list"></ul>
-    <p class="note">Fonts need the Themes+ plugin installed first on most clients.</p>
+    <div class="tabs" id="category-tabs">
+      <button data-cat="All" class="active">All</button>
+      <button data-cat="Sans Serif">Sans Serif</button>
+      <button data-cat="Serif">Serif</button>
+      <button data-cat="Display">Display</button>
+      <button data-cat="Handwriting">Handwriting</button>
+      <button data-cat="Monospace">Monospace</button>
+    </div>
+    <ul class="item-list" id="font-list"></ul>
+    <div class="pagination" id="pagination"></div>
   </section>
 
-  <section id="install">
+  <section id="install" class="install">
     <h2>Install</h2>
-    <ol class="steps">
-      <li><span>1</span> Copy the theme or font URL above.</li>
-      <li><span>2</span> In your client, open <code>Settings → Themes</code> or <code>Settings → Fonts</code>.</li>
-      <li><span>3</span> Tap <code>+</code>, paste the URL, install, and enable it.</li>
+    <ol>
+      <li>Copy the font URL above.</li>
+      <li>In your client, open <code>Settings &rarr; Fonts</code>.</li>
+      <li>Tap <code>+</code>, paste the URL, install, and enable it.</li>
     </ol>
   </section>
 </main>
 
 <footer>
-  <p>CordVault by slzr0</p>
-  <p class="fine">Fan-made project, not affiliated with Discord Inc. Client mods may violate Discord's ToS — use at your own risk.</p>
+  <p>CordVault by slzr0. Fan-made project, not affiliated with Discord Inc. Client modifications may violate Discord's Terms of Service — use at your own risk.</p>
 </footer>
 
 <script type="module" src="js/main.js"></script>

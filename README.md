@@ -1,20 +1,19 @@
 # CordVault
 
-Themes and fonts for **any** Discord client mod — any Discord client mod.
+Fonts for Discord client mods — 1,961 fonts, copy a URL and paste it in your client.
 
 **Site:** https://cordvault-six.vercel.app
-
-Copy a theme or font URL from the catalog, paste it in your client's Themes/Fonts page, and enable it.
 
 ## Structure
 
 - `index.html` — the site
 - `css/` — stylesheets
-- `js/` — catalog logic and data
+- `js/` — catalog, pagination, and font data
+- `api/font.js` — generates a spec 1 font pack for any font in the catalog
 - `assets/icons/` — SVG icons
-- `themes/` — theme JSON files (install by URL)
-- `fonts/` — font JSON files (install by URL)
+- `assets/fonts/` — hosted TTF files
+- `fonts/` — ready-made font pack JSON files
 - `docs/` — install and contribution guides
-- `scripts/` — validation and catalog build scripts
+- `scripts/` — validation scripts
 
 Built by slzr0. Not affiliated with Discord Inc. Client modifications may violate Discord's Terms of Service — use at your own risk.
