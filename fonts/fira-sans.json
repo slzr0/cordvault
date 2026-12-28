@@ -1,0 +1,15 @@
+{
+  "name": "Fira Sans",
+  "main": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-700-normal.woff2"
+  },
+  "display": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/fira-sans@5/files/fira-sans-latin-700-normal.woff2"
+  }
+}

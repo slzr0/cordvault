@@ -1,0 +1,15 @@
+{
+  "name": "Comfortaa",
+  "main": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-700-normal.woff2"
+  },
+  "display": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/comfortaa@5/files/comfortaa-latin-700-normal.woff2"
+  }
+}

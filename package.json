@@ -1,7 +1,7 @@
 {
   "name": "cordvault",
   "version": "1.0.0",
-  "description": "Themes and fonts for any Discord client mod",
+  "description": "Themes and fonts for Discord client mods",
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate.mjs",

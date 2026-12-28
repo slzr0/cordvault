@@ -6,7 +6,9 @@ import { renderCatalog, themeSwatch, fontSwatch } from "./catalog.js";
 const fontLink = document.createElement("link");
 fontLink.rel = "stylesheet";
 fontLink.href =
-  "https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Poppins:wght@600&family=Nunito:wght@700&family=DM+Sans:wght@600&family=Roboto:wght@500&family=Open+Sans:wght@600&family=Montserrat:wght@600&family=JetBrains+Mono:wght@600&display=swap";
+  "https://fonts.googleapis.com/css2?" +
+  FONTS.map((f) => "family=" + f.family.replace(/ /g, "+") + ":wght@600").join("&") +
+  "&display=swap";
 document.head.appendChild(fontLink);
 
 const themeList = document.getElementById("theme-list");

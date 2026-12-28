@@ -1,0 +1,15 @@
+{
+  "name": "Rubik",
+  "main": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-700-normal.woff2"
+  },
+  "display": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/rubik@5/files/rubik-latin-700-normal.woff2"
+  }
+}

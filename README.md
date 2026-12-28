@@ -1,6 +1,6 @@
 # CordVault
 
-Themes and fonts for **any** Discord client mod — Bunny, Revenge, Vendetta, Velocord, and more.
+Themes and fonts for **any** Discord client mod — any Discord client mod.
 
 **Site:** https://cordvault-six.vercel.app
 

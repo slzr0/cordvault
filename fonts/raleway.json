@@ -1,0 +1,15 @@
+{
+  "name": "Raleway",
+  "main": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-700-normal.woff2"
+  },
+  "display": {
+    "regular": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-400-normal.woff2",
+    "medium": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-500-normal.woff2",
+    "semibold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-600-normal.woff2",
+    "bold": "https://cdn.jsdelivr.net/npm/@fontsource/raleway@5/files/raleway-latin-700-normal.woff2"
+  }
+}

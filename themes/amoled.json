@@ -1,0 +1,71 @@
+{
+  "authors": [
+    {
+      "name": "slzr0"
+    }
+  ],
+  "description": "True-black AMOLED theme with purple highlights. Clean on OLED, easy on battery.",
+  "name": "AMOLED",
+  "rawColors": {
+    "BRAND_360": "#c9a7ff",
+    "BRAND_500": "#A072EE",
+    "BRAND_600": "#7c4dff",
+    "PRIMARY_100": "#ffffff",
+    "PRIMARY_300": "#c9c4de",
+    "PRIMARY_500": "#8b86a8",
+    "PRIMARY_600": "#16161f",
+    "PRIMARY_700": "#0a0a10",
+    "PRIMARY_800": "#050508",
+    "PRIMARY_900": "#000000"
+  },
+  "semanticColors": {
+    "BACKGROUND_ACCENT": [
+      "#A072EE"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0a0a10"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#050508"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#030304"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#000000"
+    ],
+    "BRAND_NEW": [
+      "#A072EE"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#9a95b5"
+    ],
+    "HEADER_PRIMARY": [
+      "#ffffff"
+    ],
+    "HEADER_SECONDARY": [
+      "#cdb2ff"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#ffffff"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#ffffff"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#c9c4de"
+    ],
+    "TEXT_LINK": [
+      "#c9a7ff"
+    ],
+    "TEXT_MUTED": [
+      "#9a95b5"
+    ],
+    "TEXT_NORMAL": [
+      "#f0eef8"
+    ]
+  }
+}
