@@ -64,21 +64,28 @@ function renderPagination(pages) {
     if (i === 1 || i === pages || Math.abs(i - page) <= 2) nums.push(i);
     else if (nums[nums.length - 1] !== "...") nums.push("...");
   }
+  const chevL = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>';
+  const chevR = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>';
   paginationEl.innerHTML = `
-    <button ${page === 1 ? "disabled" : ""} data-page="${page - 1}">&larr; Prev</button>
-    ${nums
-      .map((n) =>
-        n === "..."
-          ? '<span class="dots">...</span>'
-          : `<button data-page="${n}" class="${n === page ? "active" : ""}">${n}</button>`
-      )
-      .join("")}
-    <button ${page === pages ? "disabled" : ""} data-page="${page + 1}">Next &rarr;</button>`;
+    <div class="page-bar">
+      <button class="page-nav" ${page === 1 ? "disabled" : ""} data-page="${page - 1}">${chevL} Prev</button>
+      <div class="page-nums">
+        ${nums
+          .map((n) =>
+            n === "..."
+              ? '<span class="dots">\u2026</span>'
+              : `<button data-page="${n}" class="${n === page ? "active" : ""}">${n}</button>`
+          )
+          .join("")}
+      </div>
+      <button class="page-nav" ${page === pages ? "disabled" : ""} data-page="${page + 1}">Next ${chevR}</button>
+    </div>
+    <p class="page-info">Page ${page} of ${pages}</p>`;
   paginationEl.querySelectorAll("button[data-page]").forEach((btn) => {
     btn.addEventListener("click", () => {
       page = Number(btn.dataset.page);
       render();
-      document.getElementById("fonts").scrollIntoView({ behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
   });
 }
