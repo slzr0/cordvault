@@ -11,7 +11,6 @@ let query = "";
 const listEl = document.getElementById("font-list");
 const paginationEl = document.getElementById("pagination");
 const searchEl = document.getElementById("font-search");
-document.getElementById("font-count").textContent = FONTS.length.toLocaleString();
 
 function filtered() {
   return FONTS.filter(
@@ -88,16 +87,6 @@ searchEl.addEventListener("input", () => {
   query = searchEl.value.trim().toLowerCase();
   page = 1;
   render();
-});
-
-document.querySelectorAll("#category-tabs button").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll("#category-tabs button").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    category = btn.dataset.cat;
-    page = 1;
-    render();
-  });
 });
 
 render();
