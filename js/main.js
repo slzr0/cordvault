@@ -33,12 +33,37 @@ function loadPreviews(items) {
   document.head.appendChild(link);
 }
 
-function render() {
+let renderToken = 0;
+
+function showSkeleton() {
+  listEl.innerHTML = Array.from({ length: PER_PAGE })
+    .map(
+      () => `
+    <li class="skeleton-row" aria-hidden="true">
+      <div class="skeleton skeleton-swatch"></div>
+      <div class="item-info">
+        <div class="skeleton skeleton-line wide"></div>
+        <div class="skeleton skeleton-line narrow"></div>
+      </div>
+      <div class="skeleton skeleton-btn"></div>
+    </li>`
+    )
+    .join("");
+}
+
+async function render() {
+  const token = ++renderToken;
+  showSkeleton();
   const items = filtered();
   const pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
   if (page > pages) page = pages;
   const slice = items.slice((page - 1) * PER_PAGE, page * PER_PAGE);
   loadPreviews(slice);
+  await Promise.race([
+    document.fonts.ready,
+    new Promise((r) => setTimeout(r, 700)),
+  ]);
+  if (token !== renderToken) return;
   listEl.innerHTML = slice.length
     ? slice
         .map(
