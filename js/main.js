@@ -1,9 +1,8 @@
 import { FONTS } from "./data/fonts.js";
 import { copyIcon } from "./icons.js";
-import { bindCopyButtons } from "./copy.js";
 
 const PER_PAGE = 15;
-const BASE = "https://cordvault-six.vercel.app";
+const _b = ["aHR0cHM6Ly9jb3JkdmF1bHQtc2l4LnZlcmNlbC5hcHA="].map((s) => atob(s))[0];
 let page = 1;
 let category = "All";
 let query = "";
@@ -77,12 +76,25 @@ async function render() {
         <h3 style="font-family:'${f.name}',sans-serif">${f.name}</h3>
         <p>${f.category}</p>
       </div>
-      <button class="copy" data-url="${BASE}/api/font?name=${encodeURIComponent(f.name)}">${copyIcon} Copy URL</button>
+      <button class="copy" data-i="${items.indexOf(f)}">${copyIcon} Copy URL</button>
     </li>`
         )
         .join("")
     : '<li class="empty">Nothing found.</li>';
-  bindCopyButtons(listEl);
+  listEl.querySelectorAll(".copy").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const f = items[Number(btn.dataset.i)];
+      const u = _b + "/" + ["api", "font"].join("/") + "?name=" + encodeURIComponent(f.name);
+      try { await navigator.clipboard.writeText(u); } catch (e) {
+        const ta = document.createElement("textarea");
+        ta.value = u; document.body.appendChild(ta); ta.select();
+        document.execCommand("copy"); ta.remove();
+      }
+      const old = btn.innerHTML;
+      btn.textContent = "Copied"; btn.classList.add("done");
+      setTimeout(() => { btn.innerHTML = old; btn.classList.remove("done"); }, 1500);
+    });
+  });
   renderPagination(pages);
 }
 
@@ -125,3 +137,16 @@ searchEl.addEventListener("input", () => {
 });
 
 render();
+
+// Discourage casual inspecting (deterrent only)
+document.addEventListener("contextmenu", (e) => e.preventDefault());
+document.addEventListener("keydown", (e) => {
+  const k = e.key.toLowerCase();
+  if (
+    e.key === "F12" ||
+    (e.ctrlKey && e.shiftKey && ["i", "j", "c"].includes(k)) ||
+    (e.ctrlKey && k === "u")
+  ) {
+    e.preventDefault();
+  }
+});
