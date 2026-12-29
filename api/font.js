@@ -1,3 +1,5 @@
+import EXTRA from "./extra-fonts.json" with { type: "json" };
+
 const KEYS = [
   "ABCGintoNord-ExtraBold", "ggsans-Normal", "ggsans-Medium", "ggsans-Semibold",
   "ggsans-Bold", "ggsans-ExtraBold", "ggsans-NormalItalic", "ggsans-MediumItalic",
@@ -33,7 +35,7 @@ async function findTtf(name) {
 export default async function handler(req, res) {
   const name = (req.query.name || "").trim();
   if (!name) return res.status(400).json({ error: "Missing ?name=" });
-  const ttf = await findTtf(name);
+  const ttf = EXTRA[name] || (await findTtf(name));
   if (!ttf) return res.status(404).json({ error: `Font not found: ${name}` });
   const main = {};
   for (const key of KEYS) main[key] = ttf;

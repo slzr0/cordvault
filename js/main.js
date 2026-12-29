@@ -21,34 +21,37 @@ function filtered() {
 }
 
 function loadPreviews(items) {
-  const id = "preview-fonts";
-  document.getElementById(id)?.remove();
-  const link = document.createElement("link");
-  link.id = id;
-  link.rel = "stylesheet";
-  link.href =
-    "https://fonts.googleapis.com/css2?" +
-    items.map((f) => "family=" + f.name.replace(/ /g, "+")).join("&") +
-    "&display=swap";
-  document.head.appendChild(link);
-}
-
-let renderToken = 0;
-
-function showSkeleton() {
-  listEl.innerHTML = Array.from({ length: PER_PAGE })
-    .map(
-      () => `
-    <li class="skeleton-row" aria-hidden="true">
-      <div class="skeleton skeleton-swatch"></div>
-      <div class="item-info">
-        <div class="skeleton skeleton-line wide"></div>
-        <div class="skeleton skeleton-line narrow"></div>
-      </div>
-      <div class="skeleton skeleton-btn"></div>
-    </li>`
-    )
-    .join("");
+  document.querySelectorAll(".preview-fonts").forEach((el) => el.remove());
+  const google = items.filter((f) => !f.source);
+  if (google.length) {
+    const link = document.createElement("link");
+    link.className = "preview-fonts";
+    link.rel = "stylesheet";
+    link.href =
+      "https://fonts.googleapis.com/css2?" +
+      google.map((f) => "family=" + f.name.replace(/ /g, "+")).join("&") +
+      "&display=swap";
+    document.head.appendChild(link);
+  }
+  for (const f of items.filter((x) => x.source === "fontsource")) {
+    const link = document.createElement("link");
+    link.className = "preview-fonts";
+    link.rel = "stylesheet";
+    link.href = `https://cdn.jsdelivr.net/fontsource/css/${f.id}@latest/index.css`;
+    document.head.appendChild(link);
+  }
+  const share = items.filter((x) => x.source === "fontshare");
+  if (share.length) {
+    const style = document.createElement("style");
+    style.className = "preview-fonts";
+    style.textContent = share
+      .map(
+        (f) =>
+          `@font-face{font-family:'${f.name}';src:url('assets/fonts/${f.slug}${f.ext}');font-display:swap}`
+      )
+      .join("");
+    document.head.appendChild(style);
+  }
 }
 
 async function render() {

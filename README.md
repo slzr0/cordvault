@@ -4,9 +4,9 @@
 
 # CordVault
 
-**1,961 fonts for your client. Copy a URL, paste it, done.**
+**3,390 fonts for your client. Copy a URL, paste it, done.**
 
-[![Fonts](https://img.shields.io/badge/fonts-1%2C961-A072EE?style=flat-square)](https://cordvault-six.vercel.app)
+[![Fonts](https://img.shields.io/badge/fonts-3%2C390-A072EE?style=flat-square)](https://cordvault-six.vercel.app)
 [![Website](https://img.shields.io/badge/website-cordvault--six.vercel.app-A072EE?style=flat-square)](https://cordvault-six.vercel.app)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -24,9 +24,9 @@ The site is intentionally minimal: a title, a search bar, the font list, and pag
 
 ## Features
 
-- **1,961 fonts** — the full Google Fonts catalog, ready to install
+- **3,390 fonts** — Google Fonts, Fontsource, and Fontshare catalogs combined, ready to install
 - **Search** — find any font instantly by name
-- **Pagination** — 15 fonts per page, 131 pages, no endless scrolling
+- **Pagination** — 15 fonts per page, 226 pages, no endless scrolling
 - **Live previews** — every font name renders in its own typeface
 - **Loading skeletons** — smooth shimmer placeholders while fonts load
 - **One-tap install URLs** — every font generates a spec 1 font pack on the fly
@@ -71,7 +71,7 @@ cordvault/
 │   ├── copy.js           # copy-to-clipboard
 │   ├── icons.js          # inline SVG icons
 │   └── data/
-│       └── fonts.js      # all 1,961 fonts
+│       └── fonts.js      # all 3,390 fonts
 ├── api/
 │   └── font.js           # generates a font pack for any font
 ├── assets/
