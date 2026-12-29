@@ -167,3 +167,49 @@ footer {
 .skeleton-line.wide { width: 45%; }
 .skeleton-line.narrow { width: 25%; height: 11px; }
 .skeleton-btn { width: 104px; height: 38px; border-radius: 9px; flex-shrink: 0; }
+
+.page-jump {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.page-jump input {
+  width: 72px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.page-jump input::-webkit-outer-spin-button,
+.page-jump input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.page-jump input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(160, 114, 238, 0.25);
+}
+.page-jump button {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+.page-jump button:hover { filter: brightness(1.1); }
+.page-jump button:active { transform: scale(0.97); }

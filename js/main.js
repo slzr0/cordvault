@@ -138,7 +138,27 @@ function renderPagination(pages) {
       </div>
       <button class="page-nav" ${page === pages ? "disabled" : ""} data-page="${page + 1}">Next ${chevR}</button>
     </div>
-    <p class="page-info">Page ${page} of ${pages}</p>`;
+    <div class="page-jump">
+      <span>Page</span>
+      <input id="page-input" type="number" min="1" max="${pages}" value="${page}" aria-label="Page number">
+      <span>of ${pages}</span>
+      <button id="page-go">Go</button>
+    </div>`;
+  const jump = () => {
+    const input = paginationEl.querySelector("#page-input");
+    const target = Math.min(pages, Math.max(1, parseInt(input.value, 10) || page));
+    if (target !== page) {
+      page = target;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      input.value = page;
+    }
+  };
+  paginationEl.querySelector("#page-go").addEventListener("click", jump);
+  paginationEl.querySelector("#page-input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter") jump();
+  });
   paginationEl.querySelectorAll("button[data-page]").forEach((btn) => {
     btn.addEventListener("click", () => {
       page = Number(btn.dataset.page);
