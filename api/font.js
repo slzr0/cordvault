@@ -1,4 +1,5 @@
 import EXTRA from "./extra-fonts.json" with { type: "json" };
+import SLUGS from "./slugs.json" with { type: "json" };
 
 const KEYS = [
   "ABCGintoNord-ExtraBold", "ggsans-Normal", "ggsans-Medium", "ggsans-Semibold",
@@ -33,7 +34,7 @@ async function findTtf(name) {
 }
 
 export default async function handler(req, res) {
-  const name = (req.query.name || "").trim();
+  const name = (req.query.name || SLUGS[(req.query.slug || "").toLowerCase()] || "").trim();
   if (!name) return res.status(400).json({ error: "Missing ?name=" });
   const ttf = EXTRA[name] || (await findTtf(name));
   if (!ttf) return res.status(404).json({ error: `Font not found: ${name}` });
@@ -46,6 +47,6 @@ export default async function handler(req, res) {
     description: `${name} font pack from CordVault`,
     previewText: name,
     main,
-    source: `https://cordvault-six.vercel.app/api/font?name=${encodeURIComponent(name)}`,
+    source: `https://cordvault-six.vercel.app/fonts/${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.json`,
   });
 }

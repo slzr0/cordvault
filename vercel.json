@@ -1,3 +1,9 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/fonts/:slug.json",
+      "destination": "/api/font?slug=:slug"
+    }
+  ]
 }

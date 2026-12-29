@@ -102,7 +102,7 @@ async function render() {
   listEl.querySelectorAll(".copy").forEach((btn) => {
     btn.addEventListener("click", async () => {
       const f = items[Number(btn.dataset.i)];
-      const u = _b + "/" + ["api", "font"].join("/") + "?name=" + encodeURIComponent(f.name);
+      const u = _b + "/fonts/" + f.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".json";
       try { await navigator.clipboard.writeText(u); } catch (e) {
         const ta = document.createElement("textarea");
         ta.value = u; document.body.appendChild(ta); ta.select();
