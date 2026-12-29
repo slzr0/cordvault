@@ -103,5 +103,4 @@ Want to add a font or fix something? See [docs/adding-a-font.md](docs/adding-a-f
 ---
 
 <div align="center">
-<sub>Fan-made project. Not affiliated with Discord Inc. Client modifications may violate Discord's Terms of Service — use at your own risk.</sub>
 </div>
