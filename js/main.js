@@ -46,7 +46,7 @@ function loadPreviews(items) {
     style.textContent = share
       .map(
         (f) =>
-          `@font-face{font-family:'${f.name}';src:url('assets/fonts/${f.slug}${f.ext}');font-display:swap}`
+          `@font-face{font-family:'${f.name}';src:url('${f.url || `assets/fonts/${f.slug}${f.ext}`}');font-display:swap}`
       )
       .join("");
     document.head.appendChild(style);
