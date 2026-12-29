@@ -53,6 +53,24 @@ function loadPreviews(items) {
   }
 }
 
+let renderToken = 0;
+
+function showSkeleton() {
+  listEl.innerHTML = Array.from({ length: PER_PAGE })
+    .map(
+      () => `
+    <li class="skeleton-row" aria-hidden="true">
+      <div class="skeleton skeleton-swatch"></div>
+      <div class="item-info">
+        <div class="skeleton skeleton-line wide"></div>
+        <div class="skeleton skeleton-line narrow"></div>
+      </div>
+      <div class="skeleton skeleton-btn"></div>
+    </li>`
+    )
+    .join("");
+}
+
 async function render() {
   const token = ++renderToken;
   showSkeleton();
