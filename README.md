@@ -100,7 +100,3 @@ Want to add a font or fix something? See [docs/adding-a-font.md](docs/adding-a-f
 
 [MIT](LICENSE) © slzr0
 
----
-
-<div align="center">
-</div>
